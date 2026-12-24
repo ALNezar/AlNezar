@@ -14,17 +14,16 @@
 
 ### (👉ﾟヮﾟ)👉 What I'm Up To
 
-（￣︶￣）↓ &nbsp; **Working on:**  
-<a href="https://github.com/alnezar/Fishmaster">
-  <img align="center" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=alnezar&repo=Fishmaster&theme=radical" width="320"/>
-</a>
+Learning: C, C++, memory management, data structures, and systems programming.
 
-<img src="https://github.com/user-attachments/assets/1d684332-9f2a-486f-95cd-7659520b14a0" alt="FishMaster project screenshot" width="400"/>
+Exploring: Embedded development, ESP32, firmware, and RTOS.
 
-→_→ &nbsp; **Learning:** ESP32, Firmware Development, RTOS  
-(⊙_⊙)？ &nbsp; **Ask me about:** Art, History, Strategy Games
+Building: ZibZob : a C and ESP32-based game console and experimental programming language for aliens.
 
+
+<p align="center">   <a href="https://github.com/ALNezar/ZibZob">     <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=ALNezar&repo=ZibZob&theme=radical"/>   </a> </p>
 </div>
+Interested in: Computer architecture, game development, electronics, and creative software.
 
 ---
 
